@@ -18,8 +18,8 @@
 
 ## 📊 GitHub Stats
 <div align="center">
-  <img width="32%" src="https://github-readme-stats.vercel.app/api?username=silasreddy-0&show_icons=true&theme=tokyonight" alt="GitHub stats" />
-  <img width="32%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=silasreddy-0&layout=compact&theme=tokyonight" alt="Top languages" />
+  <img width="32%" src="https://github-readme-stats-fast.vercel.app/api?username=silasreddy-0&show_icons=true&theme=tokyonight" alt="GitHub stats" />
+  <img width="32%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=silasreddy-0&layout=compact&theme=tokyonight" alt="Top languages" />
   <img width="32%" src="https://streak-stats.demolab.com?user=silasreddy-0&theme=tokyonight" alt="GitHub streak" />
 </div>
 
